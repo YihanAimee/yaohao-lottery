@@ -1,5 +1,5 @@
 window.FACTOR_DATA = {
- "updatedAt": "2026-12-04T23:51:50+08:00",
+ "updatedAt": "2026-12-06T00:01:34+08:00",
  "source": "东方财富 push2his 日K（不复权）",
  "stocks": [
   {
