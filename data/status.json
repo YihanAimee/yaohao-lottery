@@ -1,9 +1,9 @@
 {
  "ok": true,
- "lastUpdated": "2026-12-10T18:02:38+08:00",
+ "lastUpdated": "2026-12-10T22:03:41+08:00",
  "lastDate": "2026-12-10",
  "lastFactor": "562628",
- "records": 111,
+ "records": 83,
  "error": null,
  "host": "cloudflare-worker"
 }
