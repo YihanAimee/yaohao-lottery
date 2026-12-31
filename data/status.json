@@ -1,9 +1,9 @@
 {
  "ok": true,
- "lastUpdated": "2026-12-31T23:05:07+08:00",
- "lastDate": "2026-12-31",
- "lastFactor": "259247",
- "records": 83,
+ "lastUpdated": "2026-12-31T23:13:57+08:00",
+ "lastDate": "2026-10-30",
+ "lastFactor": "478663",
+ "records": 82,
  "error": null,
- "host": "cloudflare-worker"
+ "host": "runnervmtxfie"
 }
